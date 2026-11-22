@@ -62,6 +62,7 @@ PACKAGES=(
     fastfetch # system info
     wayvnc # VNC/remote desktop
     wtype # simulate keyboard input
+    socat # needed for pi-permission-modes to use with pi harness
 )
 dnf5 install -y "${PACKAGES[@]}"
 
